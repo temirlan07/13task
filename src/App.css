@@ -1,0 +1,255 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #faf9f6;
+  color: #1c1c1a;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 48px;
+  border-bottom: 1px solid #e5e2dc;
+  background-color: #ffffff;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  font-size: 16px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  font-size: 14px;
+  color: #5c5b57;
+}
+
+.cart-badge {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border: 1px solid #1c1c1a;
+  border-radius: 6px;
+}
+
+.showroom {
+  max-width: 1240px;
+  width: 100%;
+  margin: 36px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.viewer-section {
+  background: #f4f2ed;
+  border: 1px solid #e2dfd7;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.viewer-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e2dfd7;
+  background: #efece4;
+}
+
+.badge-3d {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #3e4c42;
+}
+
+.toggle-btn {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: 1px solid #c9c4b8;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.toggle-btn.active {
+  background: #24332a;
+  color: #ffffff;
+  border-color: #24332a;
+}
+
+.canvas-wrapper {
+  position: relative;
+  width: 100%;
+  height: 480px;
+}
+
+.three-canvas-container {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+.three-canvas-container:active {
+  cursor: grabbing;
+}
+
+.canvas-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(244, 242, 237, 0.85);
+  font-weight: 500;
+}
+
+.canvas-overlay.error {
+  color: #b42318;
+}
+
+.canvas-hint {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: #4f4e4a;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.details-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.category {
+  margin: 0;
+  font-size: 13px;
+  color: #6e6c65;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.price {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #24332a;
+}
+
+.description {
+  margin: 0;
+  line-height: 1.6;
+  color: #4a4945;
+  font-size: 15px;
+}
+
+.option-block {
+  padding-top: 8px;
+}
+
+.option-label {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.swatches {
+  display: flex;
+  gap: 12px;
+}
+
+.swatch {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #d0ccc2;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.swatch.selected {
+  border-color: #1c1c1a;
+  transform: scale(1.12);
+}
+
+.specs {
+  border-top: 1px solid #e5e2dc;
+  border-bottom: 1px solid #e5e2dc;
+  padding: 14px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.spec-row span:first-child {
+  color: #6e6c65;
+}
+
+.in-stock {
+  color: #245c36;
+  font-weight: 600;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 15px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #24332a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #19241d;
+}
+
+@media (max-width: 900px) {
+  .showroom {
+    grid-template-columns: 1fr;
+  }
+  .navbar {
+    padding: 16px 20px;
+  }
+  .nav-links {
+    display: none;
+  }
+}
